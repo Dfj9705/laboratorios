@@ -1,3 +1,10 @@
+# [1.8.0](https://github.com/Dfj9705/laboratorios/compare/v1.7.0...v1.8.0) (2026-12-31)
+
+
+### Features
+
+* agrega selector de sucursal ([52b25d4](https://github.com/Dfj9705/laboratorios/commit/52b25d431263242e9605df4123134ca890bc3b67))
+
 # [1.7.0](https://github.com/Dfj9705/laboratorios/compare/v1.6.0...v1.7.0) (2026-12-31)
 
 
