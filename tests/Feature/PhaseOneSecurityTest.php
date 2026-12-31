@@ -3,8 +3,8 @@
 namespace Tests\Feature;
 
 use App\Filament\Resources\Branches\BranchResource;
-use App\Models\Brand;
 use App\Models\Branch;
+use App\Models\Brand;
 use App\Models\Module;
 use App\Models\Organization;
 use App\Models\User;
@@ -171,5 +171,24 @@ class PhaseOneSecurityTest extends TestCase
         $this->assertTrue(
             $admin->canAccessBranch($this->otherBranch->id)
         );
+    }
+
+    public function test_direct_url_does_not_allow_cross_branch_access(): void
+    {
+        $this->actingAs($this->user);
+
+        $this->get(BranchResource::getUrl(
+            'edit',
+            ['record' => $this->assignedBranch->id],
+            panel: 'admin'
+        ))->assertOk();
+
+        $response = $this->get(BranchResource::getUrl(
+            'edit',
+            ['record' => $this->otherBranch->id],
+            panel: 'admin'
+        ));
+
+        $this->assertContains($response->status(), [403, 404]);
     }
 }
