@@ -44,10 +44,6 @@ class BranchesTable
             ->filters([
                 SelectFilter::make('brand')
                     ->label('Marca comercial')
-                    ->relationship('brand', 'name'),
-
-                SelectFilter::make('brand')
-                    ->label('Marca comercial')
                     ->relationship(
                         'brand',
                         'name',
