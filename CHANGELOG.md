@@ -1,3 +1,10 @@
+# [1.5.0](https://github.com/Dfj9705/laboratorios/compare/v1.4.0...v1.5.0) (2026-12-31)
+
+
+### Features
+
+* creacion de manejo de usuarios y modulos de sucursales ([01eb99d](https://github.com/Dfj9705/laboratorios/commit/01eb99d7c4ba2b3268b9cabdff134a0926c98a53))
+
 # [1.4.0](https://github.com/Dfj9705/laboratorios/compare/v1.3.0...v1.4.0) (2026-12-31)
 
 
