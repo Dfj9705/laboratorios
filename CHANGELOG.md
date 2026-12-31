@@ -1,3 +1,10 @@
+# [1.9.0](https://github.com/Dfj9705/laboratorios/compare/v1.8.0...v1.9.0) (2026-12-31)
+
+
+### Features
+
+* permisos de acceso por rol, permiso y sucursal ([c8e3de0](https://github.com/Dfj9705/laboratorios/commit/c8e3de072d1dd84310ff7c57ddf2ea0056ad8a58))
+
 # [1.8.0](https://github.com/Dfj9705/laboratorios/compare/v1.7.0...v1.8.0) (2026-12-31)
 
 
