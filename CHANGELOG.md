@@ -1,3 +1,10 @@
+# [1.4.0](https://github.com/Dfj9705/laboratorios/compare/v1.3.0...v1.4.0) (2026-12-31)
+
+
+### Features
+
+* agrega control de sucrusales ([5c98141](https://github.com/Dfj9705/laboratorios/commit/5c98141adb671332902f01980a18d865a8192e0b))
+
 # [1.3.0](https://github.com/Dfj9705/laboratorios/compare/v1.2.1...v1.3.0) (2026-12-31)
 
 
