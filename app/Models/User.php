@@ -13,6 +13,7 @@ use Spatie\Permission\Traits\HasRoles;
 use Filament\Models\Contracts\FilamentUser;
 use Filament\Panel;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
+use Illuminate\Database\Eloquent\Builder;
 
 #[Fillable([
     'name',
@@ -49,5 +50,42 @@ class User extends Authenticatable implements FilamentUser
     {
         return $this->belongsToMany(Branch::class)
             ->withTimestamps();
+    }
+
+    public function accessibleBranches(): Builder
+    {
+        $query = Branch::query()
+            ->where('is_active', true)
+            ->whereHas(
+                'brand',
+                fn(Builder $query) =>
+                    $query->where('is_active', true)
+            )
+            ->whereHas(
+                'brand.organization',
+                fn(Builder $query) =>
+                    $query->where('is_active', true)
+            );
+
+        if (!$this->is_active) {
+            return $query->whereRaw('1 = 0');
+        }
+
+        if (!$this->hasRole('super_admin')) {
+            $query->whereHas(
+                'users',
+                fn(Builder $query) =>
+                    $query->whereKey($this->getKey())
+            );
+        }
+
+        return $query;
+    }
+
+    public function canAccessBranch(int $branchId): bool
+    {
+        return $this->accessibleBranches()
+            ->whereKey($branchId)
+            ->exists();
     }
 }

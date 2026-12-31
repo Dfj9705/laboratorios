@@ -64,6 +64,10 @@ class AdminPanelProvider extends PanelProvider
                 Authenticate::class,
             ])
             ->renderHook(
+                PanelsRenderHook::TOPBAR_END,
+                fn(): string => Blade::render('@livewire("branch-switcher")'),
+            )
+            ->renderHook(
                 PanelsRenderHook::FOOTER,
                 fn(): string => Blade::render(
                     '@include("filament.components.footer")'
