@@ -1,3 +1,10 @@
+# [1.6.0](https://github.com/Dfj9705/laboratorios/compare/v1.5.0...v1.6.0) (2026-12-31)
+
+
+### Features
+
+* agrega control y asignacion de roles ([0db8cde](https://github.com/Dfj9705/laboratorios/commit/0db8cdee7a68da2498c5a2b1674a41bc63cb1185))
+
 # [1.5.0](https://github.com/Dfj9705/laboratorios/compare/v1.4.0...v1.5.0) (2026-12-31)
 
 
