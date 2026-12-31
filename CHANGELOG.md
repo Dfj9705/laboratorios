@@ -1,3 +1,10 @@
+# [1.7.0](https://github.com/Dfj9705/laboratorios/compare/v1.6.0...v1.7.0) (2026-12-31)
+
+
+### Features
+
+* agrega asignacion de sucursal ([f44fbfa](https://github.com/Dfj9705/laboratorios/commit/f44fbfa84fd9e9631ca89c45a4fba16ea16449d4))
+
 # [1.6.0](https://github.com/Dfj9705/laboratorios/compare/v1.5.0...v1.6.0) (2026-12-31)
 
 
