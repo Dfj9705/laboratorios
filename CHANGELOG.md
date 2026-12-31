@@ -1,3 +1,10 @@
+# [1.10.0](https://github.com/Dfj9705/laboratorios/compare/v1.9.0...v1.10.0) (2026-12-31)
+
+
+### Features
+
+* agrega firltro por marca en sucrusales ([e406acb](https://github.com/Dfj9705/laboratorios/commit/e406acb0944cc4b6ba752ada72e8ba8e2541c67c))
+
 # [1.9.0](https://github.com/Dfj9705/laboratorios/compare/v1.8.0...v1.9.0) (2026-12-31)
 
 
