@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Branches\Schemas;
 
+use Filament\Forms\Components\CheckboxList;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
@@ -48,6 +49,12 @@ class BranchForm
                 Toggle::make('is_active')
                     ->label('Activa')
                     ->default(true),
+
+                CheckboxList::make('modules')
+                    ->label('Módulos habilitados')
+                    ->relationship('modules', 'name')
+                    ->columns(2)
+                    ->columnSpanFull(),
             ]);
     }
 }

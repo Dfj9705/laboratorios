@@ -36,6 +36,9 @@ class BranchesTable
                 IconColumn::make('is_active')
                     ->label('Activa')
                     ->boolean(),
+                TextColumn::make('modules.name')
+                    ->label('Módulos habilitados')
+                    ->badge(),
             ])
             ->filters([
                 SelectFilter::make('brand')
