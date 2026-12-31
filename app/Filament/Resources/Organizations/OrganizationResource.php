@@ -13,6 +13,7 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
 
 class OrganizationResource extends Resource
 {
@@ -52,5 +53,24 @@ class OrganizationResource extends Resource
             'create' => CreateOrganization::route('/create'),
             'edit' => EditOrganization::route('/{record}/edit'),
         ];
+    }
+
+    public static function getEloquentQuery(): Builder
+    {
+        $query = parent::getEloquentQuery();
+        $user = auth()->user();
+
+        if ($user->hasRole('super_admin')) {
+            return $query;
+        }
+
+        return $query->whereHas(
+            'brands',
+            fn(Builder $query) =>
+                $query->whereIn(
+                    'brands.id',
+                    $user->accessibleBranches()->select('brand_id')
+                )
+        );
     }
 }

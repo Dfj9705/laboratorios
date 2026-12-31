@@ -39,22 +39,22 @@ class BranchForm
                 TextInput::make('phone')
                     ->label('Teléfono')
                     ->tel()
-                    ->maxLength(30),
+                    ->maxLength(30)->visible(fn(): bool => auth()->user()->hasRole('super_admin')),
 
                 TextInput::make('email')
                     ->label('Correo electrónico')
                     ->email()
-                    ->maxLength(150),
+                    ->maxLength(150)->visible(fn(): bool => auth()->user()->hasRole('super_admin')),
 
                 Toggle::make('is_active')
                     ->label('Activa')
-                    ->default(true),
+                    ->default(true)->visible(fn(): bool => auth()->user()->hasRole('super_admin')),
 
                 CheckboxList::make('modules')
                     ->label('Módulos habilitados')
                     ->relationship('modules', 'name')
                     ->columns(2)
-                    ->columnSpanFull(),
+                    ->columnSpanFull()->visible(fn(): bool => auth()->user()->hasRole('super_admin')),
             ]);
     }
 }

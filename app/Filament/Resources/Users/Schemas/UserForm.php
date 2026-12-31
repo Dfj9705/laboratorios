@@ -48,10 +48,16 @@ class UserForm
                     ->relationship('roles', 'name')
                     ->columns(2)
                     ->columnSpanFull()
+                    ->visible(
+                        fn(): bool =>
+                            auth()->user()->can('assignRoles', User::class)
+                    )
                     ->disabled(fn(?User $record): bool => $record?->id === auth()->id())
                     ->saveRelationshipsUsing(function (User $record, ?array $state): void {
-                        abort_unless(auth()->user()->hasRole('super_admin'), 403);
-
+                        abort_unless(
+                            auth()->user()->can('assignRoles', User::class),
+                            403
+                        );
                         if ($record->id === auth()->id()) {
                             return;
                         }
@@ -66,6 +72,10 @@ class UserForm
 
                 CheckboxList::make('branches')
                     ->label('Sucursales asignadas')
+                    ->visible(
+                        fn(): bool =>
+                            auth()->user()->can('assignBranches', User::class)
+                    )
                     ->relationship('branches', 'name')
                     ->searchable()
                     ->columns(2)

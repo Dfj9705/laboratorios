@@ -56,19 +56,4 @@ class UserResource extends Resource
             'edit' => EditUser::route('/{record}/edit'),
         ];
     }
-
-    public static function canViewAny(): bool
-    {
-        return auth()->user()->hasRole('super_admin');
-    }
-
-    public static function canCreate(): bool
-    {
-        return auth()->user()->hasRole('super_admin');
-    }
-
-    public static function canEdit(Model $record): bool
-    {
-        return auth()->user()->hasRole('super_admin');
-    }
 }

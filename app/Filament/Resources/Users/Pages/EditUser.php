@@ -14,4 +14,13 @@ class EditUser extends EditRecord
     {
         return [];
     }
+
+    protected function mutateFormDataBeforeSave(array $data): array
+    {
+        if ($this->record->id === auth()->id()) {
+            unset($data['is_active']);
+        }
+
+        return $data;
+    }
 }

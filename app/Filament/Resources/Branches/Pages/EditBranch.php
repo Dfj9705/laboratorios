@@ -14,4 +14,18 @@ class EditBranch extends EditRecord
     {
         return [];
     }
+
+    protected function mutateFormDataBeforeSave(array $data): array
+    {
+        if (!auth()->user()->hasRole('super_admin')) {
+            return \Illuminate\Support\Arr::only($data, [
+                'name',
+                'address',
+                'phone',
+                'email',
+            ]);
+        }
+
+        return $data;
+    }
 }
