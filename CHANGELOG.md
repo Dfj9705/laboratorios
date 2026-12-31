@@ -1,3 +1,10 @@
+# [1.2.0](https://github.com/Dfj9705/laboratorios/compare/v1.1.1...v1.2.0) (2026-12-31)
+
+
+### Features
+
+* creacion de modelo de organizacion ([832a558](https://github.com/Dfj9705/laboratorios/commit/832a5586025c50ee6ab1219f965033831a515e99))
+
 ## [1.1.1](https://github.com/Dfj9705/laboratorios/compare/v1.1.0...v1.1.1) (2026-12-31)
 
 
