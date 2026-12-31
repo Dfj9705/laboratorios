@@ -27,6 +27,10 @@ class UsersTable
                 IconColumn::make('is_active')
                     ->label('Activo')
                     ->boolean(),
+
+                TextColumn::make('roles.name')
+                    ->label('Roles')
+                    ->badge(),
             ])
             ->recordActions([
                 EditAction::make(),

@@ -7,6 +7,8 @@ use Filament\Forms\Components\DateTimePicker;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Schema;
+use Filament\Forms\Components\CheckboxList;
+use Spatie\Permission\Models\Role;
 
 class UserForm
 {
@@ -40,6 +42,27 @@ class UserForm
                     ->label('Activo')
                     ->default(true)
                     ->disabled(fn(?User $record): bool => $record?->id === auth()->id()),
+
+                CheckboxList::make('roles')
+                    ->label('Roles asignados')
+                    ->relationship('roles', 'name')
+                    ->columns(2)
+                    ->columnSpanFull()
+                    ->disabled(fn(?User $record): bool => $record?->id === auth()->id())
+                    ->saveRelationshipsUsing(function (User $record, ?array $state): void {
+                        abort_unless(auth()->user()->hasRole('super_admin'), 403);
+
+                        if ($record->id === auth()->id()) {
+                            return;
+                        }
+
+                        $record->syncRoles(
+                            Role::query()
+                                ->where('guard_name', 'web')
+                                ->whereIn('id', $state ?? [])
+                                ->get()
+                        );
+                    }),
             ]);
     }
 }
