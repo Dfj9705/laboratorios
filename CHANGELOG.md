@@ -1,3 +1,10 @@
+## [1.2.1](https://github.com/Dfj9705/laboratorios/compare/v1.2.0...v1.2.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* correcion en el icono ([470c02e](https://github.com/Dfj9705/laboratorios/commit/470c02e2916bda0517db56fcd77a658f1509ef69))
+
 # [1.2.0](https://github.com/Dfj9705/laboratorios/compare/v1.1.1...v1.2.0) (2026-12-31)
 
 
