@@ -9,6 +9,7 @@ use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
 
 class BranchesTable
 {
@@ -44,6 +45,19 @@ class BranchesTable
                 SelectFilter::make('brand')
                     ->label('Marca comercial')
                     ->relationship('brand', 'name'),
+
+                SelectFilter::make('brand')
+                    ->label('Marca comercial')
+                    ->relationship(
+                        'brand',
+                        'name',
+                        fn(Builder $query) => auth()->user()->hasRole('super_admin')
+                            ? $query
+                            : $query->whereIn(
+                                'brands.id',
+                                auth()->user()->accessibleBranches()->select('brand_id')
+                            )
+                    ),
             ])
             ->recordActions([
                 EditAction::make(),

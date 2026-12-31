@@ -44,4 +44,22 @@ class BranchContext
     {
         session()->forget($this->sessionKey($user));
     }
+
+    public function allowsModule(User $user, string $code): bool
+    {
+        return $this->current($user)?->hasModule($code) ?? false;
+    }
+
+    public function requireModule(User $user, string $code): Branch
+    {
+        $branch = $this->current($user);
+
+        abort_if(
+            $branch === null || !$branch->hasModule($code),
+            403,
+            'El módulo no está habilitado en la sucursal activa.'
+        );
+
+        return $branch;
+    }
 }

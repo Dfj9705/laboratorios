@@ -41,4 +41,11 @@ class Branch extends Model
         return $this->belongsToMany(User::class)
             ->withTimestamps();
     }
+
+    public function hasModule(string $code): bool
+    {
+        return $this->modules()
+            ->where('modules.code', $code)
+            ->exists();
+    }
 }
