@@ -1,3 +1,10 @@
+# [1.3.0](https://github.com/Dfj9705/laboratorios/compare/v1.2.1...v1.3.0) (2026-12-31)
+
+
+### Features
+
+* agrega control de sucursales ([501b4b8](https://github.com/Dfj9705/laboratorios/commit/501b4b898e4500494af5e4b03eaef812ea2ff61c))
+
 ## [1.2.1](https://github.com/Dfj9705/laboratorios/compare/v1.2.0...v1.2.1) (2026-12-31)
 
 
