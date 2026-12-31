@@ -35,4 +35,10 @@ class Branch extends Model
         return $this->belongsToMany(Module::class)
             ->withTimestamps();
     }
+
+    public function users(): BelongsToMany
+    {
+        return $this->belongsToMany(User::class)
+            ->withTimestamps();
+    }
 }

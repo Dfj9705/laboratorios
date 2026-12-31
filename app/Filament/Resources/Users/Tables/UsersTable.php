@@ -31,6 +31,11 @@ class UsersTable
                 TextColumn::make('roles.name')
                     ->label('Roles')
                     ->badge(),
+
+                TextColumn::make('branches.name')
+                    ->label('Sucursales asignadas')
+                    ->badge()
+                    ->placeholder('Sin asignaciones'),
             ])
             ->recordActions([
                 EditAction::make(),

@@ -63,6 +63,14 @@ class UserForm
                                 ->get()
                         );
                     }),
+
+                CheckboxList::make('branches')
+                    ->label('Sucursales asignadas')
+                    ->relationship('branches', 'name')
+                    ->searchable()
+                    ->columns(2)
+                    ->columnSpanFull()
+                    ->helperText('El superadministrador tiene acceso global.'),
             ]);
     }
 }
