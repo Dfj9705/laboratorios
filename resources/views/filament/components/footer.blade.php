@@ -1,10 +1,17 @@
-<div class="py-4 text-center text-xs text-gray-500 dark:text-gray-400">
+<footer style="
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    font-size: 12px;
+    color: #9ca3af;
+    line-height: 1.6;
+">
     <p>
-        {{ config('app.name') }}
-        &copy; {{ now()->year }}
+        &copy; {{ now()->year }} {{ config('app.name') }}
+        — Todos los derechos reservados.
     </p>
 
-    <p class="mt-1">
+    <p>
         Versión {{ config('system.version') }}
     </p>
-</div>
+</footer>
