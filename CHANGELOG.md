@@ -1,3 +1,10 @@
+# [1.11.0](https://github.com/Dfj9705/laboratorios/compare/v1.10.0...v1.11.0) (2026-12-31)
+
+
+### Features
+
+* agrega test de la fase 1 ([0d0bfe1](https://github.com/Dfj9705/laboratorios/commit/0d0bfe1db2c83f63430c64353c30eb55d56c7340))
+
 # [1.10.0](https://github.com/Dfj9705/laboratorios/compare/v1.9.0...v1.10.0) (2026-12-31)
 
 
