@@ -1,3 +1,10 @@
+## [1.1.1](https://github.com/Dfj9705/laboratorios/compare/v1.1.0...v1.1.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* improve admin panel footer and localization ([876f382](https://github.com/Dfj9705/laboratorios/commit/876f3826237bea3ea475c32e4b60d028a772739d))
+
 # [1.1.0](https://github.com/Dfj9705/laboratorios/compare/v1.0.0...v1.1.0) (2026-12-31)
 
 
