@@ -1,3 +1,10 @@
+## [1.11.1](https://github.com/Dfj9705/laboratorios/compare/v1.11.0...v1.11.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* quita filtro repetido ([61c2c39](https://github.com/Dfj9705/laboratorios/commit/61c2c39470d7d986252b5ad7ed133d507181e3b5))
+
 # [1.11.0](https://github.com/Dfj9705/laboratorios/compare/v1.10.0...v1.11.0) (2026-12-31)
 
 
