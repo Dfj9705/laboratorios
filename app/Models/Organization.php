@@ -20,4 +20,9 @@ class Organization extends Model
     {
         return $this->hasMany(Brand::class);
     }
+
+    public function patients(): HasMany
+    {
+        return $this->hasMany(Patient::class);
+    }
 }

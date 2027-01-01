@@ -37,6 +37,10 @@ class RolePermissionSeeder extends Seeder
             'roles.update',
 
             'permissions.view',
+
+            'patients.view',
+            'patients.create',
+            'patients.update',
         ];
 
         foreach ($permissions as $permission) {
