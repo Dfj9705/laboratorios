@@ -25,4 +25,9 @@ class Organization extends Model
     {
         return $this->hasMany(Patient::class);
     }
+
+    public function doctors(): HasMany
+    {
+        return $this->hasMany(Doctor::class);
+    }
 }
