@@ -35,4 +35,9 @@ class Organization extends Model
     {
         return $this->hasMany(ExamCategory::class);
     }
+
+    public function sampleTypes(): HasMany
+    {
+        return $this->hasMany(SampleType::class);
+    }
 }

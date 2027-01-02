@@ -49,6 +49,10 @@ class RolePermissionSeeder extends Seeder
             'exam_categories.view',
             'exam_categories.create',
             'exam_categories.update',
+
+            'sample_types.view',
+            'sample_types.create',
+            'sample_types.update',
         ];
 
         foreach ($permissions as $permission) {
