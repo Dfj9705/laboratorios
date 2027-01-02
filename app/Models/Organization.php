@@ -40,4 +40,9 @@ class Organization extends Model
     {
         return $this->hasMany(SampleType::class);
     }
+
+    public function measurementUnits(): HasMany
+    {
+        return $this->hasMany(MeasurementUnit::class);
+    }
 }

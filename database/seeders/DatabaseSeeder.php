@@ -18,5 +18,6 @@ class DatabaseSeeder extends Seeder
         $this->call(RolePermissionSeeder::class);
         $this->call(ExamCategorySeeder::class);
         $this->call(SampleTypeSeeder::class);
+        $this->call(MeasurementUnitSeeder::class);
     }
 }
