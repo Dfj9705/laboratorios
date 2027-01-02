@@ -1,3 +1,10 @@
+# [1.15.0](https://github.com/Dfj9705/laboratorios/compare/v1.14.0...v1.15.0) (2027-01-02)
+
+
+### Features
+
+* agrega catálogo de tipos de muestras ([750ec2b](https://github.com/Dfj9705/laboratorios/commit/750ec2b8f133dddd36ee3e22e1db408ef2c9c77d))
+
 # [1.14.0](https://github.com/Dfj9705/laboratorios/compare/v1.13.0...v1.14.0) (2027-01-02)
 
 
