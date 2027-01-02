@@ -1,3 +1,10 @@
+# [1.14.0](https://github.com/Dfj9705/laboratorios/compare/v1.13.0...v1.14.0) (2027-01-02)
+
+
+### Features
+
+* agrega catálogo de categorías de exámenes ([6368cb4](https://github.com/Dfj9705/laboratorios/commit/6368cb44167c2fcf4f56dae19dcb392706189ebb))
+
 # [1.13.0](https://github.com/Dfj9705/laboratorios/compare/v1.12.0...v1.13.0) (2027-01-02)
 
 
