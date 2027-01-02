@@ -1,3 +1,10 @@
+# [1.16.0](https://github.com/Dfj9705/laboratorios/compare/v1.15.0...v1.16.0) (2027-01-02)
+
+
+### Features
+
+* agrega catálogo de unidades de medida ([331242a](https://github.com/Dfj9705/laboratorios/commit/331242a8be6e3d1685d60d1af15cefd4b263c327))
+
 # [1.15.0](https://github.com/Dfj9705/laboratorios/compare/v1.14.0...v1.15.0) (2027-01-02)
 
 
