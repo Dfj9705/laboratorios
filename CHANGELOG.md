@@ -1,3 +1,10 @@
+# [1.13.0](https://github.com/Dfj9705/laboratorios/compare/v1.12.0...v1.13.0) (2027-01-02)
+
+
+### Features
+
+* agrega gestión de médicos referentes ([965af04](https://github.com/Dfj9705/laboratorios/commit/965af04c91825ff6f8b6c4d412550cefaf088e93))
+
 # [1.12.0](https://github.com/Dfj9705/laboratorios/compare/v1.11.1...v1.12.0) (2027-01-01)
 
 
