@@ -1,3 +1,10 @@
+# [1.12.0](https://github.com/Dfj9705/laboratorios/compare/v1.11.1...v1.12.0) (2027-01-01)
+
+
+### Features
+
+* agrega control de pacientes ([83ad9d1](https://github.com/Dfj9705/laboratorios/commit/83ad9d1770176d3107a7513d45719a93be58193b))
+
 ## [1.11.1](https://github.com/Dfj9705/laboratorios/compare/v1.11.0...v1.11.1) (2026-12-31)
 
 
